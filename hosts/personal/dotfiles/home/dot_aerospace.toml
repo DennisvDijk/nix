@@ -141,7 +141,7 @@ alt-shift-9 = 'move-workspace-to-monitor --workspace 7 next'
 
 alt-o = 'exec-and-forget open -a /Applications/Obsidian.app'
 alt-i = 'exec-and-forget open -a /Applications/iTerm.app'
-ctrl-a = 'exec-and-forget open -a /Applications/Zen.app'
+alt-a = 'exec-and-forget open -a /Applications/Zen.app'
 
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
